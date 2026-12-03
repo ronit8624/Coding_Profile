@@ -4,7 +4,6 @@ public:
         int n = nums.size();
         int maxi = 0;
         int cnt = 0;
-
         for(int i=0;i<n;i++) {
             if(nums[i] != 1) {
                 cnt = 0;
@@ -14,7 +13,6 @@ public:
                 maxi = max(maxi, cnt);
             }
         }
-
         return maxi;
     }
 };
