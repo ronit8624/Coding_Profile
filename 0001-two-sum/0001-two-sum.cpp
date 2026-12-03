@@ -1,39 +1,39 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        vector<int> ans;
         int n = nums.size();
         vector<int> temp = nums;
         sort(nums.begin(), nums.end());
-        int left = 0, right = n-1;
-        int first_element = INT_MAX;
-        int second_element = INT_MAX;
-
-        while(left < right) {
-            int sum = nums[left] + nums[right];
+        vector<int> ans;
+        int i=0, j=n-1;
+        int first_ele = -1;
+        int second_ele = -1;
+        while(i<j) {
+            int sum = nums[i] + nums[j];
             if(sum == target) {
-                first_element = nums[left];
-                second_element = nums[right];
+                first_ele = nums[i];
+                second_ele = nums[j];
                 break;
             }
             else if(sum < target) {
-                left++;
+                i++;
             }
             else {
-                right--;
+                j--;
             }
         }
-
         for(int i=0;i<n;i++) {
-            if(first_element == temp[i] || second_element == temp[i]) {
+            if(temp[i] == first_ele) {
                 ans.push_back(i);
             }
-
-            if(ans.size() == 2) break;
+            else if(temp[i] == second_ele){
+                ans.push_back(i);
+            }
         }
-
-        sort(ans.begin(), ans.end());
-
         return ans;
     }
 };
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
