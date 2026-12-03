@@ -2,24 +2,21 @@ class Solution {
 public:
     int majorityElement(vector<int>& nums) {
         int n = nums.size();
-        int cnt = 1, maxCnt = 1;
-        int el = nums[0];
-
-        for(int i=1;i<n;i++) {
-            if(nums[i] == el) {
-                cnt++;
-                maxCnt = max(maxCnt, cnt);
+        int count = 1, element = nums[0];
+        int maxi = INT_MIN;
+        for(int i=0;i<n;i++) {
+            if(nums[i] == element) {
+                count++;
+                maxi = max(maxi, count);
             }
             else {
-                cnt--;
-
-                if(cnt == 0) {
-                    el = nums[i];
-                    cnt = 1;
+                count--;
+                if(count == 0) {
+                    count = 1;
+                    element = nums[i];
                 }
             }
         }
-
-        return el;
+        return element;
     }
 };
