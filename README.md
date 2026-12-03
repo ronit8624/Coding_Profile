@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/ronit8624/Coding_Profile/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/ronit8624/Coding_Profile/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ronit8624/Coding_Profile/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/ronit8624/Coding_Profile/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ronit8624/Coding_Profile/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/ronit8624/Coding_Profile/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ronit8624/Coding_Profile/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ronit8624/Coding_Profile/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ronit8624/Coding_Profile/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ronit8624/Coding_Profile/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/ronit8624/Coding_Profile/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/ronit8624/Coding_Profile/tree/master/0300-longest-increasing-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/ronit8624/Coding_Profile/tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/ronit8624/Coding_Profile/tree/master/0441-arranging-coins) |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ronit8624/Coding_Profile/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/ronit8624/Coding_Profile/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/ronit8624/Coding_Profile/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/ronit8624/Coding_Profile/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/ronit8624/Coding_Profile/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/ronit8624/Coding_Profile/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/ronit8624/Coding_Profile/tree/master/0435-non-overlapping-intervals) |
@@ -406,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ronit8624/Coding_Profile/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/ronit8624/Coding_Profile/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/ronit8624/Coding_Profile/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/ronit8624/Coding_Profile/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/ronit8624/Coding_Profile/tree/master/0347-top-k-frequent-elements) |
 | [0409-longest-palindrome](https://github.com/ronit8624/Coding_Profile/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/ronit8624/Coding_Profile/tree/master/0424-longest-repeating-character-replacement) |
@@ -447,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/ronit8624/Coding_Profile/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/ronit8624/Coding_Profile/tree/master/0202-happy-number) |
 | [0227-basic-calculator-ii](https://github.com/ronit8624/Coding_Profile/tree/master/0227-basic-calculator-ii) |
+| [0268-missing-number](https://github.com/ronit8624/Coding_Profile/tree/master/0268-missing-number) |
 | [0343-integer-break](https://github.com/ronit8624/Coding_Profile/tree/master/0343-integer-break) |
 | [0441-arranging-coins](https://github.com/ronit8624/Coding_Profile/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/ronit8624/Coding_Profile/tree/master/0509-fibonacci-number) |
@@ -778,6 +783,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/ronit8624/Coding_Profile/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ronit8624/Coding_Profile/tree/master/0090-subsets-ii) |
+| [0268-missing-number](https://github.com/ronit8624/Coding_Profile/tree/master/0268-missing-number) |
 | [0784-letter-case-permutation](https://github.com/ronit8624/Coding_Profile/tree/master/0784-letter-case-permutation) |
 | [2708-maximum-strength-of-a-group](https://github.com/ronit8624/Coding_Profile/tree/master/2708-maximum-strength-of-a-group) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/ronit8624/Coding_Profile/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
