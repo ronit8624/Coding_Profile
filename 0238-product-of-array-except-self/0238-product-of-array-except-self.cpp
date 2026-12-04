@@ -4,17 +4,18 @@ public:
         int n = nums.size();
         vector<int> ans(n);
         ans[0] = 1;
-
         for(int i=1;i<n;i++) {
-            ans[i] = ans[i-1] * nums[i-1];
+            ans[i] = (ans[i-1] * nums[i-1]);
         }
-
-        int rp = 1;
+        int right_product = 1;
         for(int i=n-1;i>=0;i--) {
-            ans[i] *= rp;
-            rp *= nums[i];
+            ans[i] *= right_product;
+            right_product *= nums[i];
         }
-
         return ans;
     }
 };
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
